@@ -113,3 +113,8 @@ Ether / IP / TCP 192.168.29.37:54190 > 54.178.114.7:https A
 ## Educational Purpose
 
 This project is developed strictly for educational and authorized network analysis purposes.
+---
+
+## Project Screenshot
+
+![Network Sniffer Output](output.png)
